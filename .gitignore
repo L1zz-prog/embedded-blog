@@ -1,0 +1,17 @@
+# Hugo 构建产物
+public/
+resources/_gen/
+.hugo_build.lock
+
+# 本地工具链（Hugo 可执行文件）
+.tools/
+
+# Obsidian 私有笔记，不进公开仓库
+notes/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

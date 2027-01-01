@@ -1,0 +1,113 @@
+baseURL: "https://l1zz-prog.github.io/embedded-blog/"
+title: Embedded
+theme: PaperMod
+
+locale: zh-CN
+defaultContentLanguage: zh
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+mainSections:
+  - posts
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+params:
+  env: production
+  title: Embedded
+  description: "嵌入式硬件与嵌入式软件的技术笔记：原理、实现与踩坑记录"
+  keywords: [嵌入式, MCU, RTOS, Linux驱动, 硬件设计, PCB, STM32]
+  author: L1zz
+  DateFormat: "2006-01-02"
+  defaultTheme: auto
+  disableThemeToggle: false
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  showtoc: true
+  tocopen: false
+  hidemeta: false
+  hideSummary: false
+  comments: false
+  assets:
+    disableHLJS: true
+  homeInfoParams:
+    Title: "你好，我是 L1zz"
+    Content: "嵌入式硬件与嵌入式软件方向研究生。这里沉淀寄存器手册、时序波形、驱动实现与调试踩坑，写作原则是先能复现，再谈理解。"
+  socialIcons:
+    - name: github
+      url: "https://github.com/L1zz-prog"
+    - name: rss
+      url: "index.xml"
+  editPost:
+    URL: "https://github.com/L1zz-prog/embedded-blog/tree/main/content"
+    Text: "查看源文件"
+    appendFilePath: true
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    limit: 10
+    keys: ["title", "permalink", "summary", "content"]
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: categories
+      name: 分类
+      url: /categories/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 30
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 40
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 50
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+taxonomies:
+  tag: tags
+  category: categories
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    codeFences: true
+    lineNos: false
+    guessSyntax: true
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
